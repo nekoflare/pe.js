@@ -8,11 +8,17 @@ It's for looking into files, and for loading them: `map` gives back a DLL as it
 would be in memory, wherever you'd like it, ready for a CPU such as
 [x86-64.js](https://github.com/nekoflare/x86-64.js).
 
+```sh
+npm install portable-executable.js
+```
+
+(npm has a `pejs` already, so it's by its long name there.)
+
 ## Use
 
 ```ts
 import { readFileSync } from "node:fs";
-import { Machine, readPE } from "pe.js";
+import { Machine, readPE } from "portable-executable.js";
 
 const pe = readPE(readFileSync("library.dll")); // or any other buffer
 

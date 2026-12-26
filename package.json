@@ -1,5 +1,5 @@
 {
-  "name": "pe.js",
+  "name": "portable-executable.js",
   "version": "0.1.0",
   "description": "Reads PE files (Windows' EXEs, DLLs and drivers, UEFI's applications) from a buffer, in TypeScript",
   "license": "MIT",
