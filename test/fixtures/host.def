@@ -1,0 +1,4 @@
+LIBRARY HOST.dll
+EXPORTS
+  host_add
+  host_seventh @7 NONAME

@@ -1,0 +1,12 @@
+LIBRARY library.dll
+EXPORTS
+  add
+  plus = add
+  next
+  sum
+  call_host
+  call_late
+  counter DATA
+  hidden @20 NONAME
+  allocate = NTDLL.RtlAllocateHeap
+  seventh = api-ms-host-l1-1-0.#7

@@ -1,0 +1,52 @@
+{
+  "name": "pe.js",
+  "version": "0.1.0",
+  "description": "Reads PE files (Windows' EXEs, DLLs and drivers, UEFI's applications) from a buffer, in TypeScript",
+  "license": "MIT",
+  "author": "catflare",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nekoflare/pe.js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nekoflare/pe.js/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "pe",
+    "portable-executable",
+    "dll",
+    "exe",
+    "parser"
+  ],
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p .",
+    "format": "prettier --write .",
+    "test": "tsc -p . && node --test \"test/*.test.js\"",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2",
+    "x86-64.js": "^0.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
